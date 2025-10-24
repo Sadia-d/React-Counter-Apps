@@ -15,13 +15,13 @@ const Counter = () => {
          }
     }
     return (
-        <div className='bg-blue-200 flex flex-col mt-40 ml-[22%] justify-center py-4 w-[600px] h-[400px] rounded-2xl'>
+        <div className='bg-blue-200 flex flex-col mt-40 lg:ml-[22%] ml-3 mr-2 lg:justify-center py-4 lg:w-[600px] lg:h-[400px] rounded-2xl'>
            <h1 className='text-4xl text-center text-white font-bold'>Counter</h1>
            <p className='text-6xl text-white text-center mt-4'>{count}</p>
            <div className=' flex justify-center gap-2.5 mt-6'>
-            <button onClick={()=>handleClick("increase")} className='px-9 bg-blue-400 py-3 rounded-xl text-white text-xl'>Increase</button>
-            <button onClick={()=>handleClick('decrease')} className='px-9 bg-blue-400 py-3 rounded-xl text-white text-xl'>Decrease</button>
-            <button onClick={()=>handleClick('reset')} className='px-9 bg-blue-400 py-3 rounded-xl text-white text-xl'>Reset</button>
+            <button onClick={()=>handleClick("increase")} className='lg:px-9 px-3 bg-blue-400 py-3 rounded-xl text-white lg:text-xl'>Increase</button>
+            <button onClick={()=>handleClick('decrease')} className='lg:px-9 px-3 bg-blue-400 py-3 rounded-xl text-white lg:text-xl'>Decrease</button>
+            <button onClick={()=>handleClick('reset')} className='lg:px-9 px-3 bg-blue-400 py-3 rounded-xl text-white lg:text-xl'>Reset</button>
            </div>
         </div>
     );
